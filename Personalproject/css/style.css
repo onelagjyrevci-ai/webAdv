@@ -1,5 +1,4 @@
-
-* {
+*{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -40,9 +39,7 @@ p {
 }
 
 a {
-    text-decoration: none;
-}
-
+    text-decoration: none;}
 
 header {
     background-color: #17141f;
@@ -176,7 +173,6 @@ header {
     background-color: #21172c;
     box-shadow: 0 0 30px #9255e833;
     overflow: hidden;
-    animation: slideRight 1s ease;
 }
 
 .hero-image img {
@@ -190,6 +186,7 @@ header {
 .hero-image:hover img {
     transform: scale(1.05);
 }
+
 .introduction {
     text-align: center;
     background-color: #21172c;
@@ -233,49 +230,95 @@ header {
     box-shadow: 0 10px 25px #00000033;
 }
 
-.home-services {
-    background-color: #21172c;
-    text-align: center;
+.beyond-section {
+    padding: 110px 10%;
+    background-color: #17121f;
 }
 
-.service-container {
+.beyond-heading {
+    max-width: 750px;
+    margin-bottom: 65px;
+}
+
+.beyond-heading h2 {
+    font-size: 48px;
+    margin: 20px 0;
+    color: white;
+}
+
+.beyond-heading h2 span {
+    color: #e64bcb;
+}
+
+.beyond-heading p:not(.small-title) {
+    color: #c4c0ce;
+    line-height: 1.8;
+    max-width: 700px;
+}
+
+.beyond-container {
+    width: 100%;
+    margin-bottom: 35px;
+}
+
+.beyond-item {
     display: flex;
-    justify-content: center;
-    gap: 25px;
-    flex-wrap: wrap;
-    margin-top: 35px;
-}
-
-.service-card {
-    flex: 1 1 230px;
-    background: #241b30;
-    border: 1px solid #49304f;
-    padding: 30px;
-    border-radius: 12px;
-    text-align: left;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 35px 10px;
+    border-top: 1px solid #49304f;
     transition: 0.3s;
 }
 
-.service-card h2 {
-    color: #9255e8;
-    font-size: 30px;
-    margin-bottom: 12px;
+.beyond-item:last-child {
+    border-bottom: 1px solid #49304f;
 }
 
-.service-card h3 {
+.beyond-item:hover {
+    padding-left: 25px;
+    background: linear-gradient(
+        90deg,
+        rgba(230, 75, 203, 0.08),
+        transparent
+    );
+}
+
+.beyond-number {
+    font-size: 18px;
     color: #e64bcb;
-    font-size: 20px;
-    margin-bottom: 15px;
+    min-width: 45px;
 }
 
-.service-card:hover {
-    transform: translateY(-8px);
-    border-color: #e64bcb;
-    box-shadow: 0 10px 25px #e64bcb22;
+.beyond-text {
+    flex: 1;
 }
+
+.beyond-text h3 {
+    font-size: 27px;
+    color: white;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.beyond-text p {
+    color: #c4c0ce;
+    line-height: 1.7;
+    max-width: 550px;
+}
+
+.beyond-symbol {
+    font-size: 30px;
+    color: #e64bcb;
+    transition: 0.3s;
+}
+
+.beyond-item:hover .beyond-symbol {
+    transform: translate(5px, -5px);
+}
+
 .approach-section {
-    background:
-        linear-gradient(90deg, #17141f, #21172c);
+    background: linear-gradient(90deg, #17141f, #21172c);
 }
 
 .approach-content {
@@ -296,6 +339,7 @@ header {
     max-width: 750px;
     margin: auto;
 }
+
 .page-hero {
     text-align: center;
     padding: 85px 10%;
@@ -312,6 +356,7 @@ header {
 .page-hero p:not(.small-title) {
     font-size: 16px;
 }
+
 .about-section {
     display: flex;
     align-items: center;
@@ -347,7 +392,6 @@ header {
     margin-bottom: 15px;
 }
 
-
 .mission {
     display: flex;
     gap: 30px;
@@ -375,8 +419,52 @@ header {
     transform: translateY(-7px);
     border-color: #9255e8;
 }
+
+.about-video {
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.about-video iframe {
+    width: 100%;
+    max-width: 850px;
+    height: 450px;
+    border: none;
+    border-radius: 15px;
+}
+
 .services-section .service-card {
     min-height: 220px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.service-card {
+    flex: 1 1 230px;
+    background: #241b30;
+    border: 1px solid #49304f;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.service-card h2 {
+    color: #9255e8;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.service-card h3 {
+    color: #e64bcb;
+    font-size: 20px;
+    margin-bottom: 15px;
 }
 
 .services-section .service-card h2 {
@@ -385,6 +473,11 @@ header {
     margin-bottom: 15px;
 }
 
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #e64bcb;
+    box-shadow: 0 10px 25px #e64bcb22;
+}
 
 .table-section {
     text-align: center;
@@ -426,9 +519,7 @@ tr:hover td {
 }
 
 tr:last-child td {
-    border-bottom: none;
-}
-
+    border-bottom: none;}
 
 .contact-section {
     display: flex;
@@ -480,6 +571,7 @@ tr:last-child td {
     object-fit: cover;
     display: block;
 }
+
 .contact-options {
     background-color: #21172c;
     text-align: center;
@@ -543,15 +635,136 @@ footer {
     background-color: #100e16;
     border-top: 1px solid #49304f;
 }
+
 footer .logo {
     display: inline-block;
     margin-bottom: 10px;
 }
+
 footer p {
     margin-top: 5px;
 }
+
 .copyright {
     font-size: 13px;
     color: #888393;
     margin-top: 15px;
 }
+
+@keyframes slideLeft{
+    from{
+        opacity: 0;
+        transform: translateX(-35px);
+    }
+    to{
+        opacity: 1;
+        transform:translateX(0);
+    }
+}
+
+@keyframes slideRight{
+    from{
+        opacity: 0;
+        transform: translateX(35px);
+    }
+    to{ 
+       opacity:1; 
+       transform:translateX(0);
+    }
+}
+
+@media(max-width: 900px){
+    .hero,
+    .about-section,
+    .contact-section{
+        flex-direction: column;
+    }
+    
+    .hero-content,
+    .about-text,
+    .contact-information,
+    .hero-image,
+    .about-image,
+    .contact-image {
+        width: 100%;
+    }
+    .mission{
+        flex-direction: column;
+    }
+    .navbar{
+        flex-direction: column;
+        gap: 15px;
+    }
+    .hero-content{
+        font-size: 42px;
+    }
+}
+
+@media(max-width:600px){
+    section{
+        padding: 55px 6%;
+    }
+    .navbar{
+        padding: 18px 6%;
+    }
+    .navlinks{
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .navlinks a{
+        font-size: 13px;
+    }
+    .logo{
+        font-size: 26px;
+    }
+    .hero-content h1{
+        font-size: 34px;
+    }
+    .page-hero h1{
+        font-size: 34px;
+    }
+    h2{
+        font-size: 27px;
+    }
+    .hero-image{
+        height: 260px;
+    }
+    .contact-image{
+        height: 280px;
+    }
+    .protect-card,
+    .service-card,
+    .mission-card,
+    .contact-option {
+        flex-basis: 100%;
+    }
+    th,td{
+        padding: 12px;
+        font-size: 13px;
+    }
+    footer{
+        padding: 30px 6%;
+    }
+    .beyond-section{
+        padding: 75px 6%;
+    }
+    .beyond-heading h2{
+        font-size: 35px;
+    }
+    .beyond-item{
+        gap: 15px;
+        padding: 25px 5px;
+    }
+    .beyond-text{
+        font-size: 21px;
+    }
+    .beyond-text p{
+        font-size: 14px;
+    }
+    .beyond-symbol{
+        font-size: 23px;
+    }
+    
+}
+
